@@ -1,6 +1,6 @@
 cask "brewau" do
-  version "0.10.1"
-  sha256 "3965f0f2b1066517c231347c4ca058751e06c34d77300d26a13df77b8d0e58c1"
+  version "0.10.2"
+  sha256 "3b52b569b905da66715a89040eb6ced81a599b530be4826269c35e805a33bb77"
 
   url "https://github.com/kastruppro/brewau/releases/download/v#{version}/brewau-#{version}.pkg"
   name "brewau"
